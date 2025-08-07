@@ -1,0 +1,17 @@
+.janela1{
+
+height:50px;
+background-color: oklab(43.611% 0.14129 -0.15466);
+}
+
+.janela2 {
+    
+    height: 100px;
+    background-color: rgb(80, 14, 100);
+}
+
+#janela3{
+  
+    height: 100px;
+background-color: rgb(44, 10, 75);
+}
